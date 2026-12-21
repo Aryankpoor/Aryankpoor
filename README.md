@@ -12,12 +12,6 @@
 
 I build web apps that take busywork out of everyday tasks and connected devices that turn sensor readings into useful information. I’m interested in software engineering roles where I can ship customer-facing features and improve the workflows behind them.
 
-## Experience
-
-**Junior Operations Associate, The Hack Foundation** · Sep 2024–Sep 2025
-
-I built Airtable automations for nonprofit onboarding and worked on a 20-person team supporting teen-led organizations. I helped teams get set up, resolved technical blockers during onboarding, and supported donation matching workflows.
-
 ## Skills
 
 <img src="https://skillicons.dev/icons?i=ts,react,nextjs,py,postgres,aws,raspberrypi,git&amp;theme=dark" width="440" alt="TypeScript, React, Next.js, Python, PostgreSQL, AWS, Raspberry Pi, and Git">
