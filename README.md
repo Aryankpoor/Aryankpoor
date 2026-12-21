@@ -25,10 +25,6 @@ I build web apps that take busywork out of everyday tasks and connected devices 
 
 ## Open source &amp; GitHub activity
 
-- **Hack Club HCB** — Alphabetized the user filter in the transactions view to make entries easier to find. [PR #8738](https://github.com/hackclub/hcb/pull/8738)
-- **freeCodeCamp** — Corrected inconsistent quotation marks in the Python review assessment. [PR #66082](https://github.com/freeCodeCamp/freeCodeCamp/pull/66082)
-- **One HTML Page Challenge** — Contributed a solar system visualization as a single HTML file. [PR #148](https://github.com/Metroxe/one-html-page-challenge/pull/148)
-
 <table>
   <tr>
     <td align="center"><a href="https://github.com/Aryankpoor#js-contribution-activity-description"><strong>244</strong></a><br><sub>Contributions in the preceding year</sub></td>
@@ -86,4 +82,8 @@ I build web apps that take busywork out of everyday tasks and connected devices 
 
 [GitHub achievements](https://github.com/Aryankpoor?tab=achievements) · [Holopin collection](https://holopin.io/@aryank)
 
-Pull Shark ×2 · Pair Extraordinaire · Quickdraw · YOLO · Public Sponsor
+<a href="https://github.com/Aryankpoor?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="44" height="44" alt="Pull Shark ×2"></a>
+<a href="https://github.com/Aryankpoor?achievement=pair-extraordinaire&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="44" height="44" alt="Pair Extraordinaire"></a>
+<a href="https://github.com/Aryankpoor?achievement=quickdraw&amp;tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default--light-medium-5450fadcbe37.png" width="44" height="44" alt="Quickdraw"></a>
+<a href="https://github.com/Aryankpoor?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="44" height="44" alt="YOLO"></a>
+<a href="https://github.com/Aryankpoor?achievement=public-sponsor&amp;tab=achievements"><img src="https://github.githubassets.com/assets/public-sponsor-default-9fa68986b057.png" width="44" height="44" alt="Public Sponsor"></a>
