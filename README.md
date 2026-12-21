@@ -1,45 +1,16 @@
-<img src="./assets/profile-hero.svg" alt="Aryan Kapoor · Full-stack developer" width="960">
+<h1 align="center">Aryan Kapoor</h1>
 
-I’m a **Computer Science & Engineering student at VIT Chennai**. I build web apps that take busywork out of everyday tasks and connected devices that turn sensor readings into useful information. I’m interested in software engineering roles where I can ship customer-facing features and improve the workflows behind them.
+<p align="center">
+  <strong>Full-stack developer</strong> · Computer Science &amp; Engineering at VIT Chennai
+</p>
 
-**[Portfolio ↗](https://aryankap.com/)** &nbsp;·&nbsp; **[Résumé ↗](https://aryankap.com/aryankapoor_resume.pdf)** &nbsp;·&nbsp; **[LinkedIn ↗](https://www.linkedin.com/in/aryankapoor19/)**
+<p align="center">
+  <a href="https://aryankap.com/"><strong>Portfolio</strong></a> ·
+  <a href="https://aryankap.com/aryankapoor_resume.pdf"><strong>Résumé</strong></a> ·
+  <a href="https://www.linkedin.com/in/aryankapoor19/"><strong>LinkedIn</strong></a>
+</p>
 
-## Selected projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://welp.co.in/quick-invoice"><img src="./assets/project-welp.svg" width="432" alt="Welp invoice builder illustration"></a>
-      <h3>Welp</h3>
-      <p>Open-source billing for independent professionals. Reuse customer details, email or download invoices, or create a one-off PDF without an account.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Postgres</code> <code>Better Auth</code></p>
-      <a href="https://welp.co.in/quick-invoice">Try Welp ↗</a> · <a href="https://github.com/Aryankpoor/welp">Source</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Aryankpoor/sensor-telemetry-dashboard"><img src="./assets/project-telemetry.svg" width="432" alt="Temperature and humidity dashboard illustration"></a>
-      <h3>Smart Home Telemetry</h3>
-      <p>A Raspberry Pi sends temperature and humidity readings to AWS. The dashboard pairs the last known reading with device status, so stale data is easy to spot.</p>
-      <p><code>Python</code> <code>MQTT</code> <code>AWS IoT</code> <code>Next.js</code></p>
-      <a href="https://github.com/Aryankpoor/sensor-telemetry-dashboard">Source &amp; architecture ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Aryankpoor/tcgnow"><img src="./assets/project-tcgnow.svg" width="432" alt="Sports trading cards illustration"></a>
-      <h3>TCGNow</h3>
-      <p>A sports trading card archive in progress. I designed the relational catalogue, built checklist imports and search APIs, and added owned-card tracking endpoints.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Postgres</code> <code>Drizzle</code></p>
-      <a href="https://github.com/Aryankpoor/tcgnow">Source ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://aryankap.com/projects/macropad"><img src="./assets/project-macropad.svg" width="432" alt="Twenty-key Pico macropad illustration"></a>
-      <h3>Modular Pico Macropad</h3>
-      <p>A custom 20-key keypad with a removable Pico H. A browser editor mirrors the keys and generates firmware for shortcuts and media controls.</p>
-      <p><code>CircuitPython</code> <code>JavaScript</code> <code>USB HID</code> <code>PCB design</code></p>
-      <a href="https://aryankap.com/projects/macropad">Write-up ↗</a> · <a href="https://github.com/Aryankpoor/macropad">Source</a>
-    </td>
-  </tr>
-</table>
+I build web apps that take busywork out of everyday tasks and connected devices that turn sensor readings into useful information. I’m interested in software engineering roles where I can ship customer-facing features and improve the workflows behind them.
 
 ## Experience
 
@@ -81,18 +52,44 @@ I built Airtable automations for nonprofit onboarding and worked on a 20-person 
   </picture>
 </a>
 
-## Certifications &amp; badges
+## Certifications
 
-**freeCodeCamp** · [Responsive Web Design](https://www.freecodecamp.org/certification/aryan-kapoorr/responsive-web-design) · [Scientific Computing with Python](https://www.freecodecamp.org/certification/aryan-kapoorr/scientific-computing-with-python-v7) · [JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/certification/aryan-kapoorr/javascript-algorithms-and-data-structures)
-
-<a href="https://github.com/Aryankpoor?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="48" height="48" alt="Pull Shark ×2"></a>
-<a href="https://github.com/Aryankpoor?achievement=pair-extraordinaire&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="48" height="48" alt="Pair Extraordinaire"></a>
-<a href="https://github.com/Aryankpoor?achievement=quickdraw&amp;tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default--light-medium-5450fadcbe37.png" width="48" height="48" alt="Quickdraw"></a>
-<a href="https://github.com/Aryankpoor?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="48" height="48" alt="YOLO"></a>
-<a href="https://github.com/Aryankpoor?achievement=public-sponsor&amp;tab=achievements"><img src="https://github.githubassets.com/assets/public-sponsor-default-9fa68986b057.png" width="48" height="48" alt="Public Sponsor"></a>
+| Credential | Issuer | Issued |
+| --- | --- | --- |
+| [Google Cloud Data Analytics Certificate](https://www.credly.com/badges/15e27e94-3a5c-4e56-a3b3-89e0fb79110c) | Google | Aug 2026 |
+| [CSS (Basic)](https://www.hackerrank.com/certificates/3b92b2052b74) | HackerRank | Apr 2026 |
+| [Networking Basics](https://www.credly.com/badges/7ecff91f-d341-4a87-a00b-75a74bc11747) | Cisco | Feb 2026 |
+| [Introduction to IoT](https://www.credly.com/badges/561132a2-693a-4def-a544-ed61d87ea0b8) | Cisco | Feb 2026 |
+| [Airtable Admin Certification](https://verify.skilljar.com/c/x2kmungmv237) | Airtable | Nov 2025 |
 
 <details>
-  <summary>Holopin badge collection</summary>
-  <br>
-  <a href="https://holopin.io/@aryank"><img src="https://holopin.me/aryank" alt="View Aryan’s Holopin badge collection"></a>
+<summary>More certificates and course completions</summary>
+
+| Credential | Issuer | Issued |
+| --- | --- | --- |
+| [Learn Java OOP](https://programiz.pro/certificates/detail/DC306344D847) | Programiz | Sep 2025 |
+| [Programming Foundations: Fundamentals](https://www.linkedin.com/learning/certificates/1d9097dd1776650077aaeb89f3c032786143bfd0767907a7bbaddde30815948e/) | LinkedIn Learning | Aug 2025 |
+| [Learn Java Basics](https://programiz.pro/certificates/detail/B1FD77468912) | Programiz | Jul 2025 |
+| [Getting Started with AWS IoT](https://www.linkedin.com/in/aryankapoor19/details/certifications/) (course completion) | AWS Training and Certification | 2025 |
+| [The Legend of Python](https://www.credential.net/13ad0d97-2465-4b25-b79b-1e5dde395dab) | Codédex | Sep 2024 |
+| [JavaScript Fundamentals](https://quiz.greatstack.dev/validate/jsbs4PL7NAlFvkTXeJlxmyPuJvMkPj82) | GreatStack | Jul 2024 |
+| [Full Stack React E-Commerce Project](https://quiz.greatstack.dev/validate/ecom4PL7NAlFvkTXeJlxmyPuJvMkPj82) | GreatStack | Jul 2024 |
+| [JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/certification/aryan-kapoorr/javascript-algorithms-and-data-structures) | freeCodeCamp | Jan 2021 |
+| [Scientific Computing with Python](https://www.freecodecamp.org/certification/aryan-kapoorr/scientific-computing-with-python-v7) | freeCodeCamp | Dec 2020 |
+| [Responsive Web Design](https://www.freecodecamp.org/certification/aryan-kapoorr/responsive-web-design) | freeCodeCamp | Oct 2020 |
+
 </details>
+
+<details>
+<summary>Coding event participation</summary>
+
+- [AXIS ’25 Winter Coding Challenge](https://unstop.com/certificate-preview/784420ce-44a0-4af2-a1ca-e686aa76abf4) · Unstop · Jan 2025
+- [BitWars 2.0](https://unstop.com/certificate-preview/259fe5ff-7e59-40f6-afc1-3f3ea1146342) · Unstop · Sep 2024
+
+</details>
+
+## Badges
+
+[GitHub achievements](https://github.com/Aryankpoor?tab=achievements) · [Holopin collection](https://holopin.io/@aryank)
+
+Pull Shark ×2 · Pair Extraordinaire · Quickdraw · YOLO · Public Sponsor
