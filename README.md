@@ -1,53 +1,72 @@
+# Aryan Kapoor
 
-<!-- ![aryan kapoor](https://github.com/Aryankpoor/Aryankpoor/blob/master/image/1.JPG?raw=true)
--->
-# Hi there 👋
-## I am Aryan Kapoor. Front-end and python developer. 
+**Full-stack developer · Computer Science & Engineering student at VIT Chennai**
 
-[![forthebadge](https://forthebadge.com/images/badges/made-with-markdown.svg)](https://forthebadge.com)
+I build web apps that take busywork out of everyday tasks and connected devices that turn sensor readings into useful information. I’m interested in software engineering roles where I can ship customer-facing features and improve the workflows behind them.
 
-![Aryan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Aryankpoor&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&theme=transparent&hide_border=true&custom_title='My_Github_Stats'&rank_icon=percentile&include_all_commits=true)
+[Portfolio](https://aryankap.com/) · [Résumé](https://aryankap.com/aryankapoor_resume.pdf) · [LinkedIn](https://www.linkedin.com/in/aryankapoor19/)
 
-[![Aryan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Aryankpoor&theme=yeblu)](https://github.com/anuraghazra/github-readme-stats)
+## Experience
 
-### Skills
-  
-  ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow?style=flat-square&logo=javascript&logoColor=white)
-  ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
-  ![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git&logoColor=white)
-  ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-  ![Node.js](https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white)
-  ![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=bootstrap)
-  ![npm](https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=npm&logoColor=white)
-  ![python](https://img.shields.io/badge/-yellow?style=flat-square&logo=python)
-  
-  
-  
+**Junior Operations Associate, The Hack Foundation** · Sep 2024–Sep 2025
 
-[![Aryan's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=Aryankapoor&bg_color=00000000&theme=cobalt)](https://Aryankpoor.netlify.app)
+I built Airtable automations for nonprofit onboarding and worked on a 20-person team supporting teen-led organizations. I helped teams get set up, resolved technical blockers during onboarding, and supported donation matching workflows.
 
+## Selected projects
 
+### Welp · Open-source invoicing
 
-  [![trophy](https://github-profile-trophy.vercel.app/?username=Aryankpoor&theme=onedark)](https://Aryankpoor.netlify.app)
+I built a billing workspace for independent professionals and small teams. Returning customers’ details can be reused, invoices can be downloaded or emailed, and a guest can create a one-off PDF invoice without opening an account.
 
-  
-   <!-- ! #### Responsive web design certification from freecodecamp.org
-  [Freecodecamp responsive web design certification](https://raw.githubusercontent.com/Aryankpoor/Aryankpoor/master/image/Capture.JPG) -->
-  
- <!--  ! #### Scientific Computing with Python from freecodecamp.org
- [freecodecamp python certification](https://github.com/Aryankpoor/Aryankpoor/blob/master/Capture.JPG?raw=true) -->
-  
- <!-- ! #### Javascript Algorithms and Data Structures from freecodecamp.org
- [feecodecamp javascript certification](https://i.ibb.co/mq2WQHX/Capture.jpg) -->
+*Next.js · TypeScript · Neon Postgres · Drizzle · Better Auth*  
+[Try the invoice generator](https://welp.co.in/quick-invoice) · [Source code](https://github.com/Aryankpoor/welp)
 
+### Smart Home Telemetry · Raspberry Pi to AWS
 
-<!-- https://user-images.githubusercontent.com/64773763/137669135-1f4bbc35-1fda-46b5-842c-d319928edf0c.mp4 -->
+I built a pipeline that sends temperature and humidity readings from a Raspberry Pi to AWS over MQTT. The dashboard shows the last known reading alongside the device’s online status, so an old value never looks like a fresh one. Current readings and historical data are stored separately.
 
+*Python · MQTT · AWS IoT Core · Lambda · DynamoDB · S3 · Next.js*  
+[Source code and architecture](https://github.com/Aryankpoor/sensor-telemetry-dashboard)
 
+### TCGNow · Sports trading card archive
 
-<a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aryankpoor&theme=dark"/>
-</a>
+I designed a relational catalogue for sports trading cards, with search APIs, an importer for existing checklists, and account endpoints that let collectors track how many copies of each card they own. The catalogue integration is in progress.
 
-[![An image of @aryank's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/aryank)](https://holopin.io/@aryank)
+*Next.js · TypeScript · Neon Postgres · Drizzle*  
+[Source code](https://github.com/Aryankpoor/tcgnow)
+
+### Modular Pico Macropad · Hardware and firmware
+
+I built a 20-key macropad around a removable Raspberry Pi Pico H. Its browser editor mirrors the physical layout and generates CircuitPython firmware for shortcuts and media controls.
+
+*CircuitPython · JavaScript · USB HID · PCB design*  
+[Project write-up](https://aryankap.com/projects/macropad) · [Source code](https://github.com/Aryankpoor/macropad)
+
+## Skills
+
+- **Web and APIs** — TypeScript, JavaScript, React, Next.js, Astro, HTML, CSS, Tailwind CSS
+- **Data and cloud** — SQL, PostgreSQL, Drizzle, AWS IoT Core, Lambda, DynamoDB, S3
+- **Automation and tooling** — Python, Airtable, Git, GitHub
+- **Embedded systems** — CircuitPython, Raspberry Pi, MQTT, PCB design
+
+## Open source & GitHub activity
+
+- **Hack Club HCB** — Alphabetized the user filter in the transactions view to make entries easier to find. [PR #8738](https://github.com/hackclub/hcb/pull/8738)
+- **freeCodeCamp** — Corrected inconsistent quotation marks in the Python review assessment. [PR #66082](https://github.com/freeCodeCamp/freeCodeCamp/pull/66082)
+- **One HTML Page Challenge** — Contributed a solar system visualization as a single HTML file. [PR #148](https://github.com/Metroxe/one-html-page-challenge/pull/148)
+
+[**244** contributions in the preceding year](https://github.com/Aryankpoor#js-contribution-activity-description) · [**68** merged public PRs](https://github.com/search?q=author%3AAryankpoor+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests) · [**23** merged public PRs in repositories outside my account](https://github.com/search?q=author%3AAryankpoor+is%3Apr+is%3Amerged+is%3Apublic+-user%3AAryankpoor&type=pullrequests)
+
+<sub>GitHub snapshot taken December 21, 2026.</sub>
+
+## Certifications & badges
+
+**freeCodeCamp** · [Responsive Web Design](https://www.freecodecamp.org/certification/aryan-kapoorr/responsive-web-design) · [Scientific Computing with Python](https://www.freecodecamp.org/certification/aryan-kapoorr/scientific-computing-with-python-v7) · [JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/certification/aryan-kapoorr/javascript-algorithms-and-data-structures)
+
+<a href="https://github.com/Aryankpoor?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="44" height="44" alt="Pull Shark ×2"></a>
+<a href="https://github.com/Aryankpoor?tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="44" height="44" alt="Pair Extraordinaire"></a>
+<a href="https://github.com/Aryankpoor?tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default--light-medium-5450fadcbe37.png" width="44" height="44" alt="Quickdraw"></a>
+<a href="https://github.com/Aryankpoor?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="44" height="44" alt="YOLO"></a>
+<a href="https://github.com/Aryankpoor?tab=achievements"><img src="https://github.githubassets.com/assets/public-sponsor-default-9fa68986b057.png" width="44" height="44" alt="Public Sponsor"></a>
+
+[GitHub achievements](https://github.com/Aryankpoor?tab=achievements) · [Holopin badge collection](https://holopin.io/@aryank)
