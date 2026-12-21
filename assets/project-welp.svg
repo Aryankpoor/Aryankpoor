@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="152" viewBox="0 0 432 152" role="img" aria-labelledby="title">
+  <title id="title">Welp illustration</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#12202b"/><stop offset="1" stop-color="#24403b"/></linearGradient>
+    <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#a2efca" opacity=".22"/></pattern>
+    <clipPath id="edge"><rect width="432" height="152" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="432" height="152" fill="url(#bg)"/>
+    <rect width="432" height="152" fill="url(#grid)"/>
+    <path d="M24 33V20h13m358 0h13v13M24 119v13h13m358 0h13v-13" stroke="#a2efca" stroke-opacity=".53" fill="none"/>
+    <g transform="translate(108 23)">
+  <rect x="0" y="0" width="216" height="105" rx="10" fill="#101e28" stroke="#689487"/>
+  <path d="M0 23h216M49 23v82" stroke="#466761"/>
+  <circle cx="12" cy="11" r="2" fill="#a2efca"/><circle cx="20" cy="11" r="2" fill="#72988c"/><circle cx="28" cy="11" r="2" fill="#72988c"/>
+  <path d="M11 39h25m-25 12h15m-15 12h20m-20 13h13" stroke="#77998e" stroke-width="2" stroke-linecap="round"/>
+  <rect x="64" y="35" width="82" height="57" rx="5" fill="#1d332f" stroke="#537c6f"/>
+  <path d="M74 48h24m-24 10h54m-54 9h45m-45 11h21m21 0h12" stroke="#9abbb0" stroke-width="2" stroke-linecap="round"/>
+  <rect x="159" y="39" width="42" height="22" rx="5" fill="#a2efca"/>
+  <path d="m175 50 4 4 7-8" fill="none" stroke="#1a3b2d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M161 75h34m-34 8h21" stroke="#77998e" stroke-width="2" stroke-linecap="round"/>
+</g>
+  </g>
+</svg>

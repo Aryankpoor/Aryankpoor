@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="152" viewBox="0 0 432 152" role="img" aria-labelledby="title">
+  <title id="title">Modular Pico Macropad illustration</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1d2034"/><stop offset="1" stop-color="#32324c"/></linearGradient>
+    <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#c6b4ff" opacity=".22"/></pattern>
+    <clipPath id="edge"><rect width="432" height="152" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="432" height="152" fill="url(#bg)"/>
+    <rect width="432" height="152" fill="url(#grid)"/>
+    <path d="M24 33V20h13m358 0h13v13M24 119v13h13m358 0h13v-13" stroke="#c6b4ff" stroke-opacity=".53" fill="none"/>
+    <g transform="translate(112 20)">
+  <rect y="4" width="208" height="111" rx="12" fill="#101426"/>
+  <rect width="208" height="111" rx="12" fill="#23273d" stroke="#a393c8"/>
+  <rect x="146" y="15" width="48" height="81" rx="6" fill="#343652" stroke="#635e8b"/>
+  <rect x="157" y="28" width="25" height="33" rx="3" fill="#171b31" stroke="#ac9dda"/>
+  <path d="M161 66v17m6-17v17m6-17v17m6-17v17" stroke="#746aa2"/>
+  <circle cx="170" cy="43" r="3" fill="#b5f0d2"/>
+  <g fill="#414368" stroke="#8b80b7" stroke-width=".7">
+    <rect x="13" y="15" width="20" height="17" rx="3"/><rect x="38" y="15" width="20" height="17" rx="3"/><rect x="63" y="15" width="20" height="17" rx="3"/><rect x="88" y="15" width="20" height="17" rx="3"/><rect x="113" y="15" width="20" height="17" rx="3"/>
+    <rect x="13" y="36" width="20" height="17" rx="3"/><rect x="38" y="36" width="20" height="17" rx="3"/><rect x="63" y="36" width="20" height="17" rx="3" fill="#ad9de8"/><rect x="88" y="36" width="20" height="17" rx="3"/><rect x="113" y="36" width="20" height="17" rx="3"/>
+    <rect x="13" y="57" width="20" height="17" rx="3"/><rect x="38" y="57" width="20" height="17" rx="3"/><rect x="63" y="57" width="20" height="17" rx="3"/><rect x="88" y="57" width="20" height="17" rx="3"/><rect x="113" y="57" width="20" height="17" rx="3"/>
+    <rect x="13" y="78" width="20" height="17" rx="3"/><rect x="38" y="78" width="20" height="17" rx="3"/><rect x="63" y="78" width="20" height="17" rx="3"/><rect x="88" y="78" width="20" height="17" rx="3"/><rect x="113" y="78" width="20" height="17" rx="3" fill="#ad9de8"/>
+  </g>
+</g>
+  </g>
+</svg>

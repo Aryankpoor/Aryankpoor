@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="152" viewBox="0 0 432 152" role="img" aria-labelledby="title">
+  <title id="title">TCGNow illustration</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#25232c"/><stop offset="1" stop-color="#47362f"/></linearGradient>
+    <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffcf9e" opacity=".22"/></pattern>
+    <clipPath id="edge"><rect width="432" height="152" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="432" height="152" fill="url(#bg)"/>
+    <rect width="432" height="152" fill="url(#grid)"/>
+    <path d="M24 33V20h13m358 0h13v13M24 119v13h13m358 0h13v-13" stroke="#ffcf9e" stroke-opacity=".53" fill="none"/>
+    <g transform="translate(95 19)">
+  <g transform="translate(17 16) rotate(-11 43 48)">
+    <rect width="79" height="94" rx="8" fill="#4d3635" stroke="#c1977b"/>
+    <rect x="9" y="10" width="61" height="51" rx="4" fill="#79544c"/>
+    <path d="M14 70h40m-40 9h25" stroke="#d3a38b" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="39" cy="35" r="14" fill="none" stroke="#f6bb8a" stroke-width="2"/>
+  </g>
+  <g transform="translate(148 16) rotate(11 43 48)">
+    <rect width="79" height="94" rx="8" fill="#57443b" stroke="#cbad7e"/>
+    <rect x="9" y="10" width="61" height="51" rx="4" fill="#886746"/>
+    <path d="M14 70h42m-42 9h30" stroke="#f3d7a2" stroke-width="2" stroke-linecap="round"/>
+    <path d="m25 49 15-25 15 25Z" fill="none" stroke="#f2cb8b" stroke-width="2"/>
+  </g>
+  <g transform="translate(81 3)">
+    <rect width="79" height="101" rx="8" fill="#302e38" stroke="#ffcf9e"/>
+    <rect x="9" y="10" width="61" height="55" rx="4" fill="#5a4750"/>
+    <path d="m39 20 5 13 14 1-11 9 4 13-12-8-11 8 4-13-11-9 14-1Z" fill="#ffcf9e"/>
+    <path d="M15 76h49m-49 9h32" stroke="#d9b398" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</g>
+  </g>
+</svg>

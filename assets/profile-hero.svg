@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="268" viewBox="0 0 960 268" role="img" aria-labelledby="title desc">
+  <title id="title">Aryan Kapoor — Full-stack developer</title>
+  <desc id="desc">A circuit board sends a signal to a small dashboard.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0b1520"/><stop offset="1" stop-color="#142b31"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="68%" cy="58%" r="63%">
+      <stop stop-color="#55c8ad" stop-opacity=".25"/><stop offset="1" stop-color="#55c8ad" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="board" x2="1" y2="1">
+      <stop stop-color="#233d40"/><stop offset="1" stop-color="#13292c"/>
+    </linearGradient>
+    <linearGradient id="screen" x2="1" y2="1">
+      <stop stop-color="#1e333e"/><stop offset="1" stop-color="#10222e"/>
+    </linearGradient>
+    <linearGradient id="wave" x2="0" y2="1">
+      <stop stop-color="#74e9bf" stop-opacity=".28"/><stop offset="1" stop-color="#74e9bf" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" fill="none" stroke="#b1f3df" stroke-opacity=".085"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="268" rx="18"/></clipPath>
+    <style>
+      .signal { stroke-dasharray: 7 301; stroke-dashoffset: 7; animation: travel 3.8s ease-in-out 2; opacity: 0; }
+      .signal.late { animation-delay: .45s; }
+      @keyframes travel {
+        0% { stroke-dashoffset: 7; opacity: 0; }
+        12%, 78% { opacity: 1; }
+        100% { stroke-dashoffset: -177; opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) { .signal { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="268" fill="url(#background)"/>
+    <path d="M470 268 735 0h225v268Z" fill="url(#grid)"/>
+    <ellipse cx="743" cy="146" rx="249" ry="173" fill="url(#glow)"/>
+    <path d="M503 268 764 0M537 268 798 0M886 268l74-75" stroke="#80e9c7" stroke-opacity=".11" fill="none"/>
+    <rect x="1" y="1" width="958" height="266" rx="17" fill="none" stroke="#658988" stroke-opacity=".52"/>
+    <path d="M42 49V35h14M904 35h14v14M42 218v14h14M904 232h14v-14" fill="none" stroke="#89bbae" stroke-opacity=".7"/>
+    <g fill="#85e8c1" font-family="ui-monospace, Consolas, monospace">
+      <circle cx="65" cy="75" r="4"/>
+      <text x="79" y="80" font-size="15" font-weight="600" letter-spacing="3">FULL-STACK DEVELOPER</text>
+    </g>
+    <text x="57" y="153" fill="#f2f9f7" font-family="Segoe UI, Arial, sans-serif" font-weight="750" font-size="69" letter-spacing="-2.2">Aryan Kapoor</text>
+    <text x="63" y="190" fill="#acc6c9" font-family="Segoe UI, Arial, sans-serif" font-size="21">Web apps · Automation · Connected devices</text>
+    <g aria-hidden="true">
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+        <path d="M675 151h30l24-27h61" stroke="#529989"/>
+        <path d="M675 169h38l31-27h46" stroke="#426f71"/>
+        <path class="signal" d="M675 151h30l24-27h61" stroke="#a4f8d7" stroke-width="3.5"/>
+        <path class="signal late" d="M675 169h38l31-27h46" stroke="#77dcee" stroke-width="3.5"/>
+      </g>
+      <g transform="translate(557 94)">
+        <rect x="0" y="6" width="121" height="109" rx="13" fill="#081a1f" opacity=".72"/>
+        <rect width="121" height="109" rx="13" fill="url(#board)" stroke="#69bca6"/>
+        <path d="M10 24h25l13 13v11m63-24H86l-13 13v11M10 85h25l12-12v-4m64 16H87l-13-12v-4" stroke="#458774" fill="none"/>
+        <g fill="#88deb8"><circle cx="12" cy="12" r="2"/><circle cx="109" cy="12" r="2"/><circle cx="12" cy="97" r="2"/><circle cx="109" cy="97" r="2"/></g>
+        <path d="M45 41v-5m10 5v-5m10 5v-5m10 5v-5M45 68v5m10-5v5m10-5v5m10-5v5M41 47h-5m5 8h-5m5 8h-5m45-16h5m-5 8h5m-5 8h5" stroke="#81d3ae" stroke-width="1.5"/>
+        <rect x="41" y="41" width="40" height="27" rx="4" fill="#0e2028" stroke="#9ceac9"/>
+        <path d="M49 55h6l3-5 5 9 3-4h7" stroke="#8fefc7" fill="none" stroke-width="1.5"/>
+        <circle cx="101" cy="55" r="3" fill="#8fefc7"/>
+      </g>
+      <g transform="translate(764 64)">
+        <rect x="3" y="7" width="139" height="124" rx="13" fill="#081a1f" opacity=".75"/>
+        <rect width="139" height="124" rx="13" fill="url(#screen)" stroke="#618c8f"/>
+        <path d="M0 26h139M14 53h111m-111 19h111m-111 20h111m-111 18h111" stroke="#739e9c" stroke-opacity=".27"/>
+        <circle cx="14" cy="13" r="2.5" fill="#87ebc6"/><circle cx="23" cy="13" r="2.5" fill="#527e83"/><circle cx="32" cy="13" r="2.5" fill="#527e83"/>
+        <path d="M15 95l20-13 16 4 18-26 17 12 15-16 23 4v48H15Z" fill="url(#wave)"/>
+        <path d="M15 95l20-13 16 4 18-26 17 12 15-16 23 4" fill="none" stroke="#91f0c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="124" cy="60" r="3" fill="#c9ffe7"/>
+      </g>
+      <text x="557" y="226" fill="#9fc0b8" font-size="11" font-family="ui-monospace, Consolas, monospace" letter-spacing="2">EDGE DEVICE</text>
+      <text x="764" y="226" fill="#9fc0b8" font-size="11" font-family="ui-monospace, Consolas, monospace" letter-spacing="2">DASHBOARD</text>
+    </g>
+  </g>
+</svg>
